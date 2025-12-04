@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Pout Spiral Art",
+  "description": "Interactive generative art controlled by your facial expressions. Pout to grow the spiral!",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
